@@ -1,0 +1,21 @@
+id,name,category,quantity,price,expiry
+P001,Paracetamol,Painkiller,100,5.99,2027-12-31
+P002,Ibuprofen,Painkiller,50,8.49,2026-06-30
+P003,Amoxicillin,Antibiotic,30,12.75,2025-10-15
+P004,Cetirizine,Antihistamine,75,4.5,2026-09-20
+P005,Loratadine,Antihistamine,60,6.25,2027-01-10
+P006,Omeprazole,Acid Reducer,40,9.99,2026-11-05
+P007,Metformin,Diabetes,80,7.5,2027-03-15
+P008,Atorvastatin,Cholesterol,40,14.25,2026-07-01
+P009,Amlodipine,Blood Pressure,55,8.75,2027-02-28
+P010,Losartan,Blood Pressure,60,10.5,2026-08-12
+P011,Azithromycin,Antibiotic,25,18.99,2025-12-01
+P012,Ciprofloxacin,Antibiotic,35,15.3,2026-04-20
+P013,Pantoprazole,Acid Reducer,70,11.2,2027-05-10
+P014,Clopidogrel,Blood Thinner,20,22.5,2026-09-15
+P015,Levothyroxine,Thyroid,90,12.75,2027-11-01
+P016,Metoprolol,Blood Pressure,65,9.3,2026-10-25
+P017,Losartan + HCTZ,Blood Pressure,40,13.8,2027-01-15
+P018,Tramadol,Painkiller,15,16.5,2025-08-30
+P019,Diazepam,Anti-anxiety,10,19.9,2026-03-20
+P020,Aspirin,Painkiller,200,3.99,2028-12-31

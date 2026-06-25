@@ -1,0 +1,4 @@
+username,passwordHash,salt,role,email
+admin,8+RUg9IQbRmIaENFqaqrKCti9r9gY+IdaxwJNwIFEbE=,hDbIe1yQqJgxeqt27TNsqw==,Admin,admin@pharmatrack.com
+varsha,4qq5Sb0qXU6oDomH/ch/LZb/zDM+ZlHrZ4x4eQ9lVgY=,hDJYR0zbSB19kfTkX3mKQw==,Distributor,varsha@gmail.com
+arshi,aXlFA7V4Ck8Wr3Vt4U2dr7N4nQxb6yUe/cW9sEERHy0=,oZ6sLYRE+xQklpWz0WCSVQ==,Pharmacist,Arshi2gmail.com
